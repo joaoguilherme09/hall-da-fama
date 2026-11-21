@@ -75,7 +75,8 @@ const DATA = {
     { id: 37, nome: "Mirassol" },
     { id: 38, nome: "Atalanta" },
     { id: 39, nome: "Egito" },
-    { id: 40, nome: "Santos" }
+    { id: 40, nome: "Santos" },
+    { id: 41, nome: "Portugal" }
 
   ],
 
@@ -127,7 +128,8 @@ const DATA = {
     { id: 45, jogador_id: 15, campeonato_id: 5, time_id: 25, edicao: 7,  data: "2026-10-25" },
     { id: 46, jogador_id: 14, campeonato_id: 1, time_id: 39, edicao: 8,  data: "2026-11-02" },
     { id: 47, jogador_id: 15, campeonato_id: 8, time_id: 21, edicao: 2,  data: "2026-11-07" },
-    { id: 48, jogador_id: 7, campeonato_id: 10, time_id: 40, edicao: 3,  data: "2026-11-14" }
+    { id: 48, jogador_id: 7, campeonato_id: 10, time_id: 40, edicao: 3,  data: "2026-11-14" },
+    { id: 49, jogador_id: 3, campeonato_id: 1, time_id: 40, edicao: 9,  data: "2026-11-21" }
   ]
 }
  
