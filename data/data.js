@@ -129,7 +129,7 @@ const DATA = {
     { id: 46, jogador_id: 14, campeonato_id: 1, time_id: 39, edicao: 8,  data: "2026-11-02" },
     { id: 47, jogador_id: 15, campeonato_id: 8, time_id: 21, edicao: 2,  data: "2026-11-07" },
     { id: 48, jogador_id: 7, campeonato_id: 10, time_id: 40, edicao: 3,  data: "2026-11-14" },
-    { id: 49, jogador_id: 3, campeonato_id: 1, time_id: 40, edicao: 9,  data: "2026-11-21" }
+    { id: 49, jogador_id: 3, campeonato_id: 1, time_id: 41, edicao: 9,  data: "2026-11-21" }
   ]
 }
  
