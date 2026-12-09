@@ -78,7 +78,7 @@ const DATA = {
     { id: 40, nome: "Santos" },
     { id: 41, nome: "Portugal" },
     { id: 42, nome: "Curaçao" },
-    { id: 42, nome: "Vitória" }
+    { id: 43, nome: "Vitória" }
 
   ],
 
