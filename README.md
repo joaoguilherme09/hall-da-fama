@@ -15,6 +15,10 @@ Um site que reúne **todos os campeões dos campeonatos semanais de eFootball** 
 <a href="https://chat.whatsapp.com/IbF3DjtJJ00LP0znsKEipL?mode=gi_t"><img src="assets/readme/btn-whatsapp.svg" alt="Entrar no grupo do WhatsApp" width="330" /></a>
 
 <br />
+
+<a href="https://on-bet.vercel.app/"><img src="assets/readme/btn-palpites.svg" alt="Acessar a casa de palpites ON BETS" width="330" /></a>
+
+<br />
 <br />
 
 <a href="https://hall-da-fama-theta.vercel.app/"><img src="assets/readme/preview-hero.jpg" alt="Tela inicial do Hall da Fama" width="100%" /></a>
@@ -170,6 +174,10 @@ O site usa um tema **neon escuro**, com rosa, violeta e ciano sobre fundo quase 
 <a href="https://hall-da-fama-theta.vercel.app/"><img src="assets/readme/btn-site.svg" alt="Acessar o site" width="260" /></a>
 &nbsp;
 <a href="https://chat.whatsapp.com/IbF3DjtJJ00LP0znsKEipL?mode=gi_t"><img src="assets/readme/btn-whatsapp.svg" alt="Entrar no grupo do WhatsApp" width="260" /></a>
+
+<br />
+
+<a href="https://on-bet.vercel.app/"><img src="assets/readme/btn-palpites.svg" alt="Acessar a casa de palpites ON BETS" width="260" /></a>
 
 ⭐ Se curtiu o projeto, deixe uma estrela no repositório!
 
