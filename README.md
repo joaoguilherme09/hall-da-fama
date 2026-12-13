@@ -173,6 +173,7 @@ O site usa um tema **neon escuro**, com rosa, violeta e ciano sobre fundo quase 
 ## 🗺️ Roadmap
 
 - [x] 💬 Botão flutuante para o grupo do WhatsApp
+- [x] 🎯 Destaque e atalho para a casa de palpites **ON BETS**
 - [ ] 📊 Gráficos com porcentagens e visual aprimorado
 - [ ] 🌗 Tema claro e escuro
 - [ ] 📖 Aba **"Sobre nós"** com a história da org
