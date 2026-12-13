@@ -1227,4 +1227,8 @@ footer span { color: var(--pink); }
   .hero-glow-cyan, .hero-glow-violet { width: 240px; height: 240px; }
   .bg-glow { width: 220px !important; height: 220px !important; }
   .section-sub { font-size: 0.85rem; padding: 0 0.5rem; }
+  .bet-card { flex-direction: column; text-align: center; gap: 1rem; padding: 2.4rem 1.3rem 1.5rem; }
+  .bet-icon { width: 64px; height: 64px; font-size: 1.9rem; }
+  .bet-title { font-size: 2rem; }
+  .bet-cta { width: 100%; justify-content: center; }
 }
