@@ -14,6 +14,8 @@
   --violet:  #8B5CF6;   /* roxo/violeta — transição rosa↔ciano, 3º lugar */
   --accent:  #FF2EC4;
   --whats:   #25D366;
+  --gold:    #FFD23F;   /* dourado — destaque da casa de palpites ON BETS */
+  --gold-rgb: 255,210,63;
 
   /* As mesmas cores em formato "R,G,B" — usadas nas transparências:
      rgba(var(--pink-rgb), 0.2) = rosa-choque com 20% de opacidade */
@@ -1039,6 +1041,213 @@ footer span { color: var(--pink); }
   outline-offset: 3px;
 }
 
+/* ─── CASA DE PALPITES (ON BETS) ─────────────────────── */
+#palpites {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  padding: 1rem 1.5rem 2rem;
+}
+
+.bet-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+  width: 100%;
+  max-width: 900px;
+  padding: 1.8rem 2rem;
+  border-radius: 14px;
+  text-decoration: none;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 0% 0%, rgba(var(--gold-rgb),0.18), transparent 55%),
+    radial-gradient(circle at 100% 100%, rgba(var(--pink-rgb),0.2), transparent 55%),
+    var(--bg3);
+  border: 1.5px solid rgba(var(--gold-rgb),0.55);
+  box-shadow:
+    0 0 0 1px rgba(var(--pink-rgb),0.15) inset,
+    0 10px 40px rgba(var(--gold-rgb),0.12),
+    0 0 30px rgba(var(--pink-rgb),0.15);
+  overflow: hidden;
+  transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+}
+
+.bet-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--gold);
+  box-shadow:
+    0 0 0 1px rgba(var(--pink-rgb),0.25) inset,
+    0 14px 50px rgba(var(--gold-rgb),0.25),
+    0 0 40px rgba(var(--pink-rgb),0.25);
+}
+
+.bet-card:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
+}
+
+.bet-new {
+  position: absolute;
+  top: 0.9rem;
+  right: 1rem;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  background: var(--gold);
+  color: var(--bg);
+  font-family: var(--font-cond);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.bet-icon {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  font-size: 2.3rem;
+  background: var(--bg);
+  border: 2px solid var(--gold);
+  box-shadow: 0 0 22px rgba(var(--gold-rgb),0.35);
+}
+
+.bet-text { flex: 1; min-width: 0; }
+
+.bet-label {
+  font-family: var(--font-cond);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.bet-title {
+  margin: 0.15rem 0 0.4rem;
+  font-family: var(--font-display);
+  font-size: 2.4rem;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  color: var(--heading);
+}
+
+.bet-title span {
+  background: linear-gradient(90deg, var(--gold), var(--pink));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.bet-sub {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.bet-cta {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.85rem 1.4rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--gold), var(--pink));
+  color: var(--bg);
+  font-family: var(--font-cond);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.bet-cta svg { width: 18px; height: 18px; transition: transform 0.25s; }
+.bet-card:hover .bet-cta svg { transform: translateX(4px); }
+
+/* Brilho que atravessa o card e selo "Novidade" pulsando, para chamar atenção */
+.bet-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -60%;
+  width: 40%;
+  height: 100%;
+  background: linear-gradient(100deg, transparent, rgba(255,255,255,0.12), transparent);
+  transform: skewX(-20deg);
+  animation: betShine 4.5s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.bet-new { animation: betPulse 1.8s ease-in-out infinite; }
+.bet-icon { animation: betFloat 3s ease-in-out infinite; }
+
+@keyframes betShine {
+  0%, 60% { left: -60%; }
+  100%    { left: 130%; }
+}
+
+@keyframes betPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(var(--gold-rgb),0.6); }
+  50%      { box-shadow: 0 0 0 8px rgba(var(--gold-rgb),0); }
+}
+
+@keyframes betFloat {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-5px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bet-card::before, .bet-new, .bet-icon { animation: none; }
+}
+
+/* Atalho da casa de palpites no menu — fica visível também no celular */
+.nav-bet {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--gold);
+  background: rgba(var(--gold-rgb),0.1);
+  color: var(--gold);
+  font-family: var(--font-cond);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-decoration: none;
+  box-shadow: 0 0 14px rgba(var(--gold-rgb),0.25);
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+}
+
+.nav-bet:hover {
+  background: var(--gold);
+  color: var(--bg);
+  box-shadow: 0 0 22px rgba(var(--gold-rgb),0.5);
+}
+
+.nav-bet:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.nav-bet-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+  animation: betPulse 1.8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-bet-dot { animation: none; }
+}
+
 /* ─── RESPONSIVO ─────────────────────────────────────── */
 /* Fica no final para sempre sobrescrever as regras acima */
 @media (max-width: 768px) {
@@ -1060,4 +1269,8 @@ footer span { color: var(--pink); }
   .hero-glow-cyan, .hero-glow-violet { width: 240px; height: 240px; }
   .bg-glow { width: 220px !important; height: 220px !important; }
   .section-sub { font-size: 0.85rem; padding: 0 0.5rem; }
+  .bet-card { flex-direction: column; text-align: center; gap: 1rem; padding: 2.4rem 1.3rem 1.5rem; }
+  .bet-icon { width: 64px; height: 64px; font-size: 1.9rem; }
+  .bet-title { font-size: 2rem; }
+  .bet-cta { width: 100%; justify-content: center; }
 }
