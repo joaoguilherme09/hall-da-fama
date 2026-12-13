@@ -31,7 +31,7 @@ Um site que reúne **todos os campeões dos campeonatos semanais de eFootball** 
 ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Deploy-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-[🎯 Sobre](#-sobre-o-projeto) · [📸 Galeria](#-galeria) · [✨ Funcionalidades](#-funcionalidades) · [🛠️ Tecnologias](#️-tecnologias-utilizadas) · [🎨 Identidade visual](#-identidade-visual) · [📁 Estrutura](#-estrutura-do-projeto) · [🚀 Como rodar](#-como-rodar-localmente)
+[🎯 Sobre](#-sobre-o-projeto) · [🎯 ON BETS](#-novidade-casa-de-palpites-on-bets) · [📸 Galeria](#-galeria) · [✨ Funcionalidades](#-funcionalidades) · [🛠️ Tecnologias](#️-tecnologias-utilizadas) · [🎨 Identidade visual](#-identidade-visual) · [📁 Estrutura](#-estrutura-do-projeto) · [🚀 Como rodar](#-como-rodar-localmente)
 
 </div>
 
@@ -50,6 +50,23 @@ O **Hall da Fama** nasceu para resolver isso: um lugar único, rápido e bonito 
 - 🛡️ **Administração**: ter um registro oficial e organizado de todas as edições.
 
 > 💬 Quer jogar com a gente? Use o botão **ENTRAR NA ORG** lá em cima ou o botão flutuante do WhatsApp no próprio site.
+
+<img src="assets/readme/divider.svg" width="100%" alt="" />
+
+## 🎯 Novidade: Casa de Palpites ON BETS
+
+A ORG ON CAMPS agora tem a **própria casa de palpites**: o **[ON BETS](https://on-bet.vercel.app/)**! 🎉
+
+No Hall da Fama ela aparece em dois lugares, para ninguém perder:
+
+- 🟡 **Card de destaque** logo abaixo da tela inicial, com o selo **NOVIDADE** e o botão **FAZER MEUS PALPITES**.
+- 🔗 **Atalho ON BETS no menu** do topo, visível também no celular.
+
+<div align="center">
+
+<a href="https://on-bet.vercel.app/"><img src="assets/readme/btn-palpites.svg" alt="Acessar a casa de palpites ON BETS" width="330" /></a>
+
+</div>
 
 <img src="assets/readme/divider.svg" width="100%" alt="" />
 
@@ -94,6 +111,7 @@ O **Hall da Fama** nasceu para resolver isso: um lugar único, rápido e bonito 
 | ↕️ | **Ordenação** | Clique nas colunas da tabela para ordenar. |
 | 📈 | **Ranking Histórico** | Todos que já venceram pelo menos um campeonato, do 1º ao último colocado em títulos. |
 | 📊 | **Gráficos** | Títulos por jogador, por campeonato, times mais frequentes e a evolução dos títulos ao longo do tempo. |
+| 🎯 | **Casa de Palpites ON BETS** | Card de destaque e atalho no menu que levam direto para o [ON BETS](https://on-bet.vercel.app/), a casa de palpites da org. |
 | 💬 | **Botão flutuante do WhatsApp** | Atalho fixo na tela para entrar no grupo da org. |
 | 📱 | **Responsivo** | Layout pensado para celular e computador. |
 | 🔗 | **Compartilhamento** | Metadados Open Graph e Twitter Card para um preview bonito ao compartilhar o link. |
