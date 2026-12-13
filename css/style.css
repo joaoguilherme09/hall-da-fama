@@ -14,6 +14,8 @@
   --violet:  #8B5CF6;   /* roxo/violeta — transição rosa↔ciano, 3º lugar */
   --accent:  #FF2EC4;
   --whats:   #25D366;
+  --gold:    #FFD23F;   /* dourado — destaque da casa de palpites ON BET */
+  --gold-rgb: 255,210,63;
 
   /* As mesmas cores em formato "R,G,B" — usadas nas transparências:
      rgba(var(--pink-rgb), 0.2) = rosa-choque com 20% de opacidade */
