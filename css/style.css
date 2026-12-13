@@ -465,9 +465,9 @@ nav {
   border-radius: 0 0 4px 4px;
 }
 
-.podium-slot.first  .podium-block { height: 90px; background: linear-gradient(180deg, rgba(var(--pink-rgb),0.4), rgba(var(--pink-rgb),0.15)); border: 1px solid rgba(var(--pink-rgb),0.4); border-top: none; }
-.podium-slot.second .podium-block { height: 60px; background: linear-gradient(180deg, rgba(var(--cyan-rgb),0.3), rgba(var(--cyan-rgb),0.08)); border: 1px solid rgba(var(--cyan-rgb),0.25); border-top: none; }
-.podium-slot.third  .podium-block { height: 40px; background: linear-gradient(180deg, rgba(var(--violet-rgb),0.3), rgba(var(--violet-rgb),0.08)); border: 1px solid rgba(var(--violet-rgb),0.25); border-top: none; }
+.podium-slot.first  .podium-block { background: linear-gradient(180deg, rgba(var(--pink-rgb),0.4), rgba(var(--pink-rgb),0.15)); border: 1px solid rgba(var(--pink-rgb),0.4); border-top: none; }
+.podium-slot.second .podium-block { background: linear-gradient(180deg, rgba(var(--cyan-rgb),0.3), rgba(var(--cyan-rgb),0.08)); border: 1px solid rgba(var(--cyan-rgb),0.25); border-top: none; }
+.podium-slot.third  .podium-block { background: linear-gradient(180deg, rgba(var(--violet-rgb),0.3), rgba(var(--violet-rgb),0.08)); border: 1px solid rgba(var(--violet-rgb),0.25); border-top: none; }
 
 .podium-rank {
   font-family: var(--font-display);
@@ -475,9 +475,16 @@ nav {
   letter-spacing: 0.05em;
 }
 
-.podium-slot.first  .podium-rank { color: var(--pink); font-size: 2rem; }
+.podium-slot.first  .podium-rank { color: var(--pink); }
 .podium-slot.second .podium-rank { color: var(--cyan); }
 .podium-slot.third  .podium-rank { color: var(--violet); }
+
+/* Altura do bloco pela posição no ranking (não pelo lugar na tela):
+   empatados na mesma posição ficam com blocos do mesmo tamanho */
+.podium-slot.rank-1 .podium-block { height: 90px; }
+.podium-slot.rank-2 .podium-block { height: 60px; }
+.podium-slot.rank-3 .podium-block { height: 40px; }
+.podium-slot.rank-1 .podium-rank  { font-size: 2rem; }
 
 /* ─── CHAMPIONS TABLE ───────────────────────────────── */
 #champions {
