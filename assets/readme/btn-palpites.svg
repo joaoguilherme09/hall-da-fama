@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="70" viewBox="0 0 330 70" role="img" aria-label="Acessar a casa de palpites ON BETS da ORG ON CAMPS">
+  <defs>
+    <linearGradient id="bet" x1="0" y1="0" x2="330" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFD23F"/>
+      <stop offset="1" stop-color="#FF2EC4"/>
+    </linearGradient>
+    <linearGradient id="fill" x1="0" y1="0" x2="330" y2="70" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2A1A06"/>
+      <stop offset="1" stop-color="#1A0B2E"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-60%" width="140%" height="220%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- brilho externo pulsando -->
+  <rect x="6" y="6" width="318" height="58" rx="29" fill="none" stroke="url(#bet)" stroke-width="3" opacity="0.5" filter="url(#glow)">
+    <animate attributeName="opacity" values="0.3;0.85;0.3" dur="2s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- corpo do botão (pílula) -->
+  <rect x="6" y="6" width="318" height="58" rx="29" fill="url(#fill)" stroke="url(#bet)" stroke-width="2.5"/>
+
+  <!-- medalhão com alvo (palpite certeiro) -->
+  <circle cx="40" cy="35" r="22" fill="#07050D" stroke="#FFD23F" stroke-width="2"/>
+  <g fill="none" stroke="#FFD23F" stroke-width="1.8">
+    <circle cx="40" cy="35" r="12"/>
+    <circle cx="40" cy="35" r="6.5" stroke="#FF2EC4"/>
+  </g>
+  <circle cx="40" cy="35" r="2.4" fill="#FFD23F">
+    <animate attributeName="r" values="2.4;3.4;2.4" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- selo NOVO -->
+  <rect x="226" y="13" width="44" height="17" rx="8.5" fill="#FFD23F">
+    <animate attributeName="opacity" values="1;0.55;1" dur="1.4s" repeatCount="indefinite"/>
+  </rect>
+  <text x="248" y="25.5" text-anchor="middle" font-family="'Barlow Condensed', 'Arial Narrow', Arial, sans-serif" font-size="11" font-weight="700" fill="#07050D">NOVO</text>
+
+  <!-- textos -->
+  <text x="78" y="33" font-family="'Bebas Neue', Impact, 'Arial Narrow', sans-serif" font-size="26" textLength="140" lengthAdjust="spacingAndGlyphs" fill="#FFFFFF">FAZER PALPITES</text>
+  <text x="79" y="53" font-family="'Barlow Condensed', 'Arial Narrow', Arial, sans-serif" font-size="11" textLength="170" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#FFD23F">ON BETS · CASA DE PALPITES</text>
+
+  <!-- seta -->
+  <g transform="translate(297 35)" fill="none" stroke="url(#bet)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-8 0h16M2 -7l7 7-7 7">
+      <animateTransform attributeName="transform" type="translate" values="0 0;4 0;0 0" dur="1.6s" repeatCount="indefinite"/>
+    </path>
+  </g>
+</svg>
