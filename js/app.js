@@ -55,6 +55,9 @@ function getRanking() {
 }
 
 // ─── PODIUM ────────────────────────────────────────────
+// A classe first/second/third define a cor pelo lugar do card na tela;
+// a classe rank-N define a altura do bloco pela posição real no ranking,
+// assim jogadores empatados ficam com blocos da mesma altura.
 function renderPodium() {
   const ranking = getRanking();
   const top3    = ranking.slice(0, 3);
@@ -63,7 +66,7 @@ function renderPodium() {
   const medals  = { 1: '🥇', 2: '🥈', 3: '🥉' };
 
   document.getElementById('podiumStage').innerHTML = order.map((p, i) => `
-    <div class="podium-slot ${classes[i]}" onclick="openModal(${p.id})">
+    <div class="podium-slot ${classes[i]} rank-${p.pos}" onclick="openModal(${p.id})">
       <div class="podium-card">
         <span class="podium-crown">${medals[p.pos] || '🏅'}</span>
         <span class="podium-name">${p.nome}</span>
