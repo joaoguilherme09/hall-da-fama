@@ -1206,6 +1206,48 @@ footer span { color: var(--pink); }
   .bet-card::before, .bet-new, .bet-icon { animation: none; }
 }
 
+/* Atalho da casa de palpites no menu — fica visível também no celular */
+.nav-bet {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--gold);
+  background: rgba(var(--gold-rgb),0.1);
+  color: var(--gold);
+  font-family: var(--font-cond);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-decoration: none;
+  box-shadow: 0 0 14px rgba(var(--gold-rgb),0.25);
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+}
+
+.nav-bet:hover {
+  background: var(--gold);
+  color: var(--bg);
+  box-shadow: 0 0 22px rgba(var(--gold-rgb),0.5);
+}
+
+.nav-bet:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.nav-bet-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+  animation: betPulse 1.8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-bet-dot { animation: none; }
+}
+
 /* ─── RESPONSIVO ─────────────────────────────────────── */
 /* Fica no final para sempre sobrescrever as regras acima */
 @media (max-width: 768px) {
